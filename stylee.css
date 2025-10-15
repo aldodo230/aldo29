@@ -1,0 +1,109 @@
+/* ====== GAYA UMUM ====== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background: radial-gradient(circle at top, #00111a, #000);
+  color: white;
+  overflow-x: hidden;
+  animation: glowingBg 10s infinite alternate;
+}
+
+@keyframes glowingBg {
+  0% { background: radial-gradient(circle at top, #00111a, #000); }
+  50% { background: radial-gradient(circle at top, #003366, #000); }
+  100% { background: radial-gradient(circle at top, #330066, #000); }
+}
+
+header {
+  text-align: center;
+  padding: 30px 0;
+  color: #00ffff;
+  text-shadow: 0 0 10px #00ffff;
+  font-size: 2.5em;
+  font-weight: bold;
+}
+
+.container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 25px;
+  padding: 20px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.card {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 0 20px rgba(0, 255, 255, 0.3);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 25px #00ffff;
+}
+
+.card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-bottom: 2px solid #00ffff;
+}
+
+.card h3 {
+  text-align: center;
+  margin: 15px 0;
+  color: #00ffff;
+  text-shadow: 0 0 10px #00ffff;
+}
+
+.card p {
+  text-align: center;
+  padding: 0 15px 15px;
+  color: #fff;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  color: #00ffff;
+  text-shadow: 0 0 10px #00ffff;
+  font-size: 1.1em;
+}
+
+/* ====== EFEK ANIMASI ====== */
+.glow {
+  animation: glowEffect 2s infinite alternate;
+}
+
+@keyframes glowEffect {
+  from { text-shadow: 0 0 5px #00ffff; }
+  to { text-shadow: 0 0 25px #00ffff; }
+}
+
+/* Tombol scroll ke atas */
+#topBtn {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: #00ffff;
+  color: black;
+  border: none;
+  border-radius: 50%;
+  width: 45px;
+  height: 45px;
+  font-size: 20px;
+  cursor: pointer;
+  display: none;
+  box-shadow: 0 0 15px #00ffff;
+}
+#topBtn:hover {
+  box-shadow: 0 0 25px #00ffff;
+}
